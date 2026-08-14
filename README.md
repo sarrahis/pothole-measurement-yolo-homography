@@ -21,7 +21,7 @@ dataset/            Evaluation dataset: raw/ (100 collected images) and annotate
 yolo/               Pothole detection: training notebooks, evaluation results, predictions, and final model weights
 homography/         Core metric measurement pipeline: development notebooks, final results, and detailed README
 web_application/    Full end-to-end interface (frontend + backend) for running the pipeline
-documents/          Final technical report
+documents/          Final technical report and presentation
 ```
 
 ## Tech Stack
